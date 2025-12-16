@@ -22,7 +22,7 @@ services:
       - key: PORT
         value: 10000
       - key: MONGODB_URI
-        value: mongodb+srv://dark2291_db_user:2MCzDA3IeqS87YPY@cluster0.eepqnff.mongodb.net/fullstack-render-app?appName=Cluster0
+        value: 
       - key: JWT_SECRET
         value: your_production_jwt_secret_key_should_be_very_long_and_random
       - key: CLIENT_URL
